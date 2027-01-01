@@ -1,0 +1,165 @@
+
+/* import font from google */
+@import url('https://fonts.googleapis.com/css2?family=BBH+Bartle&family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&family=Barrio&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/* color pallete🪴 */
+:root {
+  --orange: #af6825;
+  --dark: #1B2022;
+  --moss: #4F6D3B;
+  --light: #a6b345;
+  --cream: #E8E6D9;
+  --titanium: #EEEEEE;
+}
+
+/* รวม padding กะ Border ลงทุกกล่อง */
+* { box-sizing: border-box; } 
+
+body {
+  background-color: var(--dark);
+  color: var(--cream);
+  font-family: kanit;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+/* เปลี่ยน link ทุกอันให้ไม่มีขีดเส้นใต้ 😡 */
+a {
+  text-decoration: none;
+}
+
+header {
+  position: relative;
+  background-color: var(--moss);
+  background-image: url(images/Leaves/monstera-leafy-nature-background-wallpaper.webp);
+  background-size: cover;
+  background-repeat: no-repeat;
+  width: 20vw auto;
+  margin: 0;
+  margin-bottom: 40px;
+  /* clamp(ค่าต่ำสุด, ค่าที่ปรับตามหน้าจอ, ค่าสูงสุด) */
+  padding: clamp(20px, 5vw, 100px) 20px; 
+  color: var(--cream);
+  text-shadow: 5px 5px 4px rgba(0, 0, 0, 0.654);
+}
+
+h1 {
+  font-family: Barrio;
+  font-size: 4rem;
+  padding: 0;
+  margin: 2rem 0;
+  font-weight: 300;
+}
+
+p{font-size: 1.2rem; font-weight: 400; padding: 0; margin-top: 0;}
+
+
+/* Main page */
+
+
+h2 {font-weight: 300; color: var(--cream); }
+hr {opacity: 80%; width: 300px; }
+.grid { 
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 2rem auto;
+  gap: 50px 20px;
+}
+
+.card {max-width: 200px; text-align: center; overflow-wrap: anywhere; }
+/* ชื่อตลค. */
+.card strong { display: block; text-decoration: none; font-size: 20px; font-family: kanit; color: var(--cream); font-weight: 400;}
+/* คำอธิบายตลค */
+.card span {text-decoration: none; font-family: kanit; color: var(--light);}
+
+/* 3:4 cropped thumbnails */
+.thumb {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  object-fit: cover;
+  cursor: pointer;
+  aspect-ratio: 2 / 3;
+  transition: filter 0.3s ease, transform 0.3s ease;
+}
+
+.card .thumb {border-radius: 1rem;}
+.card .thumb:hover {transform: scale(1.05);}
+
+/* Detail page ----------------------------------------*/
+
+.main-img { 
+  width: 100%; 
+  max-width: 500px; 
+  margin-top: 20px;
+  clip-path: polygon(
+    10% 0,
+    100% 0,
+    90% 100%,
+    0 100%
+  ); 
+}
+
+.gallery {
+  margin: 10px;
+  columns: 3 150px;
+  column-gap: 12px;
+}
+
+.gallery img {
+  width: 100%;
+  margin-bottom: 12px;
+  display: block;
+}
+.quote{
+  background-color: #4F6D3B;
+  color: #1B2022;
+  padding: 20px;
+  margin: 5px auto;
+  width: fit-content;
+  border-radius: 20px;
+  display: none;
+}
+.description {
+  background-color: var(--cream);
+  color: var(--dark); 
+  font-family: Bai Jamjuree;
+  padding: 10px;
+  line-height: 30px;
+  margin-bottom: 30px;
+}
+
+.BackToMainPage { width: 300px; margin: 10px; margin-left: 0; padding: 10px; background: linear-gradient(to right,var(--moss),var(--moss),#ffcccc00); text-align: left;}
+.BackToMainPage a{ font-family: BBH Bartle; color: var(--dark); font-size: 20px;}
+
+h3{font-size: 30px; font-family: kanit;}
+
+.characterName { font-family: kanit; font-size: 80px; font-weight: 500; margin: 10px; color: var(--light);}
+
+.OCleaf{ max-width: 150px ; margin: 30px 20px;}
+/* Related characters: swipe sideways */
+.related { display: flex; gap: 10px; overflow-x: auto; overflow-y: hidden; padding-bottom: 10px; -webkit-overflow-scrolling: touch; }
+.related .card { flex: 0 0 160px; width: 160px;}
+.related strong { font-size: 1em; font-weight: 300; }
+.relatedTitle{ font-weight: 500; font-size: 30px; color: #a6b345;}
+
+/* ทำให้เลื่อนลื่นขึ้น */
+.related {scroll-behavior: smooth; scroll-snap-type: x proximity;}
+.related .card {scroll-snap-align: start;}
+
+/* credit🔖 */
+.credit{
+    text-align: center;
+    background-color: var(--cream);
+    margin: 20px 0;
+    padding: 10px;
+    margin-top: 5rem;
+}
+
+.credit img{width: 90%; max-width: 600px;}
+.credit p {color: var(--dark); font-size: 1rem; margin: 0;}
+.credit p a {text-decoration: none;color: var(--moss);}
+
+.arr {text-align: center; font-size: 0.9rem; color: #777;}

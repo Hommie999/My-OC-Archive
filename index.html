@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Hommie's OC</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- CSS & Web Icon-->
+    <link rel="stylesheet" type="text/css" href="style.css" />
+    <link rel="icon" type="image/ico" href="images/Gai.png">
+    <!-- link to icon website -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body data-page="home">
+  <header>
+    <h1>ORIGINAL<br>CHARACTER<br>DATA</h1>
+    <p>By Hommie</p>
+  </header>
+  <main id="app">Loading...</main>
+
+<footer>
+  <div class="credit">
+    <img src="images/Leaves/Credit.webp" alt="">
+    <p>Designed by <a href="https://www.freepik.com">freepik</a> and <a href="https://www.magnific.com/">magnific</a></p>
+  </div>
+  <div  class="arr"> © 2026 Hommie. All rights reserved.</div>
+</footer>
+  <script >
+    const app = document.getElementById('app');
+
+    // ฟังก์ชั่น el สร้าง html
+    function el(tag, className, text) {
+      const node = document.createElement(tag);
+      if (className) node.className = className;
+      if (text) node.textContent = text;
+      return node;
+    }
+
+    function card(c) {
+      const link = el('a', 'card');
+      link.href = 'character.html?slug=' + encodeURIComponent(c.slug);
+      const img = el('img', 'thumb');
+      img.src = c.thumbnail;
+      img.alt = c.name;
+      link.append(img, el('strong', '', c.name), el('span', '', c.shortDescription));
+      return link;
+    } 
+
+    function show(data) {
+      app.textContent = '';
+      const tags = data.characters.flatMap(c => c.tags || []);
+      const categories = new Set([...(data.categories || []), ...tags]);
+
+      categories.forEach(category => {
+        const members = data.characters.filter(c => (c.tags || []).includes(category));
+        const grid = el('div', 'grid');
+        members.forEach(c => grid.append(card(c)));
+        if (!members.length) grid.append(el('p', '', 'No characters here yet!'));
+        app.append(el('h2', '', category), el('hr', ''), grid);
+      });
+    }
+
+    fetch('OC.json', { cache: 'no-cache' })
+      .then(res => {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.json();
+      })
+      .then(show)
+      .catch(err => { app.textContent = 'Error: ' + err.message; });
+    </script>
+</body>
+</html>

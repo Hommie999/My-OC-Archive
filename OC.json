@@ -1,0 +1,225 @@
+{
+  "categories": [
+    "หมาช้างและผองเพื่อน",
+    "เลมอนหลอด",
+    "อื่นๆ"
+  ],
+  "characters": [
+    {
+      "name": "หมาช้าง",
+      "slug": "elephantdog",
+      "thumbnail": "images/OC/ElephantDog&Friends/elephantdog/Profile.jpg",
+      "shortDescription": "ไม่มีใครรู้ว่าเขาคือหมาหรือช้าง",
+      "tags": ["หมาช้างและผองเพื่อน"],
+      "quote":"อึทุกวันก็ดีแล้ว...หมายความว่าสุขภาพดีไง",
+      "description": [ 
+        "<h3>คณะโลจิสติก</h3>",
+        "<p>หนุ่มใจดี รักความสงบ พึ่งพาได้ เข้ากับทุกคน แต่ชอบเก็บความรู้สึกของตัวเอง พยายามแก้ปัญหาคนเดียว, หัวโบราณนิดๆปูมหลัง พ่อแม่แยกทางกันเลยต้องสลับไปอยู่ทั้ง 2 บ้านเลยทำให้ปรับตัวและเข้ากับคนอื่นได้ดี แม้บางครั้งจะขี้เกรงใจ ปฏิเสธคนอื่นไม่ค่อยเก่ง</p>"
+      ],
+      "gallery": [
+        "images/OC/ElephantDog&Friends/elephantdog/CharacterSheet.png",
+        "images/OC/ElephantDog&Friends/elephantdog/GIF.gif",
+        "images/OC/ElephantDog&Friends/elephantdog/confident.jpg",
+        "images/OC/ElephantDog&Friends/elephantdog/curious.jpg",
+        "images/OC/ElephantDog&Friends/elephantdog/FullBody.jpg",
+        "images/OC/ElephantDog&Friends/elephantdog/group.jpg"
+      ]
+    },
+    {
+      "name": "หม้อเป็ด",
+      "slug": "duckpot",
+      "thumbnail": "images/OC/ElephantDog&Friends/duckpot/profile.png",
+      "shortDescription": "มีสามขา",
+      "tags": [
+        "หมาช้างและผองเพื่อน"
+      ],
+      "description": [
+        "<h3>เอกวิทยาศาสตร์ควอนตัม</h3>",
+        "<p>เกิดมามีความผิดปกติกับอดีตที่น่าเศร้า มีขาสามขา ด้วยนิสัยซื่อๆ และการที่เจ้าตัวไม่ค่อยรู้บริบทของสังคมทำให้เพื่อนๆต้องคอยดูแลอยู่ตลอดเวลา แต่พอหมกมุ่นเรื่องอะไรแล้วก็จะกลายเป็นอัจฉริยะในเรื่องนั้นไปเลย</p>"
+      ],
+      "gallery": [
+        "images/OC/ElephantDog&Friends/duckpot/CharacterSheet.png"
+      ]
+    },
+    {
+      "name": "หนูผี",
+      "slug": "nupi",
+      "thumbnail": "images/OC/ElephantDog&Friends/nupi/Profile.jpg",
+      "shortDescription": "เป็นนก ไม่ใช่หนู",
+      "tags": [
+        "หมาช้างและผองเพื่อน"
+      ],
+      "description": [
+        "<h3>เอกการออกแบบเครื่องประดับ</h3>",
+        "<p>ชอบแต่งเนื้อแต่งตัว เป็นคนละเอียดรอบคอบดีแต่แอบขี้วีนนิดหน่อย คิดว่าเป็นไบเซ็กซวลหรืออะไรทำนองนั้น </p>"
+      ],
+      "gallery": [
+        "images/OC/ElephantDog&Friends/nupi/CharacterSheet.png",
+        "images/OC/ElephantDog&Friends/nupi/Suit.png",
+        "images/OC/ElephantDog&Friends/nupi/StickerLine.png",
+        "images/OC/ElephantDog&Friends/nupi/eatEgg.png"
+      ]
+    },
+    {
+      "name": "โฮลลี่",
+      "slug": "holly",
+      "thumbnail": "images/OC/ElephantDog&Friends/holly/Profile.png",
+      "shortDescription": "สาวน้อยขี้สงสัย",
+      "tags": [
+        "หมาช้างและผองเพื่อน"
+      ],
+      "description": [
+        "<h3>ใครบ้างที่ไม่อยากผจญภัย?</h3>",
+        "<p>อายุ 13 ชอบแพนกวิน อยากโตเป็นผู้ใหญ่เร็วๆ แต่ก็ยังงงๆว่าโลกนี้ทำงานยังไง ตามเนื้อเรื่องแล้วก็ไปทำอะไรป่วนๆจนหมาช้างต้องมาช่วยอีกจนได้</p>"
+      ],
+      "gallery": [
+        "images/OC/ElephantDog&Friends/holly/holly-cover.gif",
+        "images/OC/ElephantDog&Friends/holly/holly(toggle)-cover.gif",
+        "images/OC/ElephantDog&Friends/holly/CharacterSheet.jpg",
+        "images/OC/ElephantDog&Friends/holly/silly.jpg",
+        "images/OC/ElephantDog&Friends/holly/summerOutfit.jpg",
+        "images/OC/ElephantDog&Friends/holly/redFace.jpg",
+        "images/OC/ElephantDog&Friends/holly/watercolor.jpg"
+      ]
+    },
+    {
+      "name": "นายฤๅทัย",
+      "slug": "heartman",
+      "thumbnail": "images/OC/LemonLord/heartman/Profile.png",
+      "shortDescription": "ชาวสวนในเรือสำราญอวกาศ",
+      "tags": [
+        "เลมอนหลอด"
+      ],
+      "description": [
+        "<h3>สวัสดีครับ ผมชื่อ MR.Heartman หรือสำหรัยคุณที่เป็นคนไทย เรียกผมว่านายฤๅทัยก็ได้ครับ!</h3>",
+        "<p>ชายลึกลับที่ทำงานเป็นชาวสวนธรรมดาใน Galaxy Express ต้นไม้ทุกต้นเขาเป็นคนดูแล แต่บางครั้งก็ถูกใช้งานหนักเกินหน้าที่</p>"
+      ],
+      "gallery": [
+        "images/OC/LemonLord/heartman/CharacterSheet.png",
+        "images/OC/LemonLord/heartman/DailyLife.jpg",
+        "images/OC/LemonLord/heartman/LovelyMan.jpg",
+        "images/OC/LemonLord/heartman/Action.jpg",
+        "images/OC/LemonLord/heartman/Peace.jpg",
+        "images/OC/LemonLord/heartman/portaritByGai.jpg",
+        "images/OC/LemonLord/heartman/welcomeToTheWonderfulWorld.jpg",
+        "images/OC/LemonLord/heartman/LemonLord.jpg"
+      ]
+    },
+    {
+      "name": "ตันตัน",
+      "slug": "tantan",
+      "thumbnail": "images/OC/LemonLord/tantan/Profile.webp",
+      "shortDescription": "คนคืบ",
+      "tags": [
+        "เลมอนหลอด"
+      ],
+      "description": [
+        "<h3>จริงๆแล้วชื่อ มาร์การิต้า</h3>",
+        "<p>สูงแค่ 1 คืบจริงๆหรือ แบบนี้ก็นั่งที่ไหล่คนเราได้พอดีเลยนะรู้ไหม</p>"
+      ],
+      "gallery": [
+        "images/OC/LemonLord/tantan/CharacterSheet.jpg",
+        "images/OC/LemonLord/tantan/Thumpsup.jpg",
+        "images/OC/LemonLord/tantan/Lick.jpg",
+        "images/OC/LemonLord/tantan/InLemonLord.jpg",
+        "images/OC/LemonLord/tantan/LemonLordCover.jpg",
+        "images/OC/LemonLord/tantan/HerCursh.jpg"
+      ]
+    },
+    {
+      "name": "มาฆ",
+      "slug": "maka",
+      "thumbnail": "images/OC/LemonLord/Maka/Profile.png",
+      "shortDescription": "ดาวที่พร้อมพุ่งทะยาน",
+      "tags": [
+        "เลมอนหลอด"
+      ],
+      "description": [
+        "<h3>- --- -- -- -</h3>",
+        "<p>สื่อสารด้วยคลื่นความถี่เสียงที่รวดเร็ว มีแค่คนไม่กี่กลุ่มบนยานที่จะฟังออกได้ หากอธิบายความเร็วให้เข้าใจ: นายมาฆสามารถพูดคำว่า แมวสองตัวสีดำกับสีขาวกินปลาทูอยู่บนหลังคาบ้านสีเขียว ได้ภายในระยะเวลาที่คุณพูดว่า แมวบนหลังคา จบพอดี(เขามีกล่องเสียงพิเศษ) ทำหน้าที่เป็นหัวหน้าหน่วยสำรวจประจำยาน Galaxy Express นานๆทีจะเห็นเขายิ้มนะ</p>"
+      ],
+      "gallery": [
+        "images/OC/LemonLord/Maka/CharacterSheet.png",
+        "images/OC/LemonLord/Maka/Sketch.jpg"
+      ]
+    },
+    {
+      "name": "ดร.ญาโน",
+      "slug": "yano",
+      "thumbnail": "images/OC/LemonLord/yano/Profile.jpg",
+      "shortDescription": "กองเวชกิจประจำยาน",
+      "tags": [
+        "เลมอนหลอด"
+      ],
+      "description": [
+        "<h3></h3>",
+        "<p>ผิวเป็นไทเทเนียมและไวต่อความร้อนมาก (มีข่าวลือว่าเธอใส่ชิปเก็บข้อมูลลับไว้ใต้ผิวหนัง) จริงๆแล้วเป็นนักวิทยาศาตร์ ญาโนอยากทำวิจัยมากแต่โดนจับทำหน้าที่เป็นหมอประจำยาน Galaxy Express เลยทำได้แค่ถอนหายใจไปวันๆกับทำงานที่ได้รับมอบหมาย (ถึงส่วนใหญ่หุ่นยนต์ AI ที่เธอสร้างขึ้นมาและตั้งชื่อว่ามันเผา มันจะรักษาคนไข้ให้แทนก็เถอะ) สังคมค่อนข้างแคบ นอกจากนักวิทย์ในยานแล้ว มีเพื่อนร่วมงาน คือนางพยาบาลผู้ช่วยชื่อฟูเลียส ที่ชอบทะเลาะกันบ่อยๆเพราะเรื่องขนร่วง</p>"
+      ],
+      "gallery": [
+        "images/OC/LemonLord/yano/CharacterSheet.png",
+        "images/OC/LemonLord/yano/withFura.jpg"
+      ]
+    },
+    {
+      "name": "CHEW01",
+      "slug": "chew01",
+      "thumbnail": "images/OC/Others/chew/Profile.png",
+      "shortDescription": "สาวจักรกล",
+      "tags": [
+        "อื่นๆ"
+      ],
+      "description": [
+        "<h3>ชิว</h3>",
+        "<p>แม้ว่าจะลิ้มรสไม่ได้แต่ก็ชอบเคี้ยวหมากฝรั่ง ผมด้านหน้ายาวและยืดหดกลับได้อย่างน่าประหลาด เธอไม่ใช่มนุษย์แต่เป็นหุ่นยนต์ที่ถูกสร้างขึ้น</p>"
+      ],
+      "gallery": [
+        "images/OC/Others/chew/Full.png",
+        "images/OC/Others/chew/Lowres.gif",
+        "images/OC/Others/chew/GameVer..png"
+      ]
+    },
+    {
+      "name": "มะลิ",
+      "slug": "mali",
+      "thumbnail": "images/OC/Others/mali/Profile.jpg",
+      "shortDescription": "สาวน้อยรักพ่อ",
+      "tags": [
+        "อื่นๆ"
+      ],
+      "description": [
+        "<h3>ไม่ใช่ Teto</h3>",
+        "<p>รักใครไม่ได้ เพราะรักชาติไปหมดแล้ว</p>"
+      ],
+      "gallery": [
+        "images/OC/Others/mali/Aryan.jpg",
+        "images/OC/Others/mali/regret.jpg",
+        "images/OC/Others/mali/Sketch.jpg",
+        "images/OC/Others/mali/Sister.jpg",
+        "images/OC/Others/mali/smile.jpg",
+        "images/OC/Others/mali/punk.heic"
+      ]
+    },
+    {
+      "name": "Hommie Mascot",
+      "slug": "Hommie",
+      "thumbnail": "images/OC/Others/Mascot/Profile.jpg",
+      "shortDescription": "mascot",
+      "tags": [
+        "อื่นๆ"
+      ],
+      "description": [
+        "<h3></h3>",
+        "<p>ที่จริง หนูนึกชื่อที่เหมาะกับตัวละครนี้ไม่ออก แต่ทุกคนชอบเรียกว่าหอมมี่/โฮมมี่ เดิมทีเป็นตัวละครประกอบการ์ตูนที่วาดขึ้นตอนประถม และเมื่อหนูเริ่มเล่นอินเตอร์เน็ต หนูก็ใช้โปรไฟล์บน Facebook และเพื่อน ๆ ออนไลน์ก็เริ่มจดจำว่าเธอคือมาสคอตของหนู ปัจจุบันไม่มีดีไซน์ที่ตายตัว ใส่เสื้อแบบไหน สีอะไรก็ได้</p>"
+      ],
+      "gallery": [
+        "images/OC/Others/Mascot/ClassicCharacterSheet.jpg",
+        "images/OC/Others/Mascot/Evo.png",
+        "images/OC/Others/Mascot/mascot-cover.gif",
+        "images/OC/Others/Mascot/Lesbain.jpg",
+        "images/OC/Others/Mascot/VtuberModel.jpg",
+        "images/OC/Others/Mascot/twentyminParody.png",
+        "images/OC/Others/Mascot/NeoHommie.jpg"
+      ]
+    }
+  ]
+}

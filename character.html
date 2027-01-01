@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>Character Data</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- CSS & Web Icon-->
+    <link rel="stylesheet" type="text/css" href="style.css" />
+    <link rel="icon" type="image/ico" href="images/Gai.png">
+    <!-- link to icon website -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body class="characterDataBody" data-page="character">
+  <div class="BackToMainPage"><a href="index.html">&laquo; Back to main page</a></div>
+  <main id="app">Loading...</main>
+  <script>
+  const app = document.getElementById('app');
+  const leaves = [
+    'images/Leaves/arrow.webp',
+    'images/Leaves/fern-left.webp',
+    'images/Leaves/fern-right.webp',
+    'images/Leaves/heart.webp',
+    'images/Leaves/horizonalMonstera.webp',
+    'images/Leaves/mint.webp',
+    'images/Leaves/papyrus.webp',
+    'images/Leaves/plam.webp',
+    'images/Leaves/pointed.webp',
+    'images/Leaves/round.webp',
+    'images/Leaves/silver.webp',
+    'images/Leaves/skelaton.webp',
+    'images/Leaves/thinMonstera.webp',
+    'images/Leaves/varleaves.webp',
+    'images/Leaves/verticalmonstera.webp',
+    'images/Leaves/zebraAllo.webp'
+  ]
+
+  function getLeaf(character) {
+    const id = character.slug;
+
+    let hash = 0;
+    for (let i = 0; i < id.length; i++) {
+      hash = (hash * 31 + id.charCodeAt(i)) | 0;
+    }
+
+    const index = Math.abs(hash) % leaves.length;
+    return leaves[index];
+  }
+
+  function el(tag, className, text) {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text) node.textContent = text;
+    return node;
+  }
+
+  function image(src, alt, className) {
+    const img = el('img', className);
+    img.src = src;
+    img.alt = alt;
+    return img;
+  }
+
+  function show(data) {
+    app.textContent = '';
+    const slug = new URLSearchParams(location.search).get('slug');
+    const character = data.characters.find(c => c.slug === slug);
+    if (!character) {
+      app.append(el('p', '', 'Character not found.'));
+      return;
+    }
+    document.title = character.slug + ' - DATA';
+
+    const description = el('div', 'description');
+    description.innerHTML = [].concat(character.description || '').join('\n');
+    const quote = el('div', 'quote');
+    quote.innerHTML = [].concat(character.quote || '').join('\n');
+
+    const gallery = el('div', 'gallery');
+    (character.gallery || []).forEach(src => gallery.append(image(src, character.name)));
+
+    app.append(
+      image(character.thumbnail, character.name, 'thumb main-img'),
+      el('h1', 'characterName', character.name),
+      quote,
+      description,
+      image(getLeaf(character), '', 'OCleaf'),
+      el('hr',''),
+      gallery
+    );
+
+    const related = data.characters
+      .filter(c => c.slug !== character.slug)
+      .sort((a, b) => {
+        const aMatch = (a.tags || []).some(t => (character.tags || []).includes(t));
+        const bMatch = (b.tags || []).some(t => (character.tags || []).includes(t));
+
+        return Number(bMatch) - Number(aMatch);
+      });
+
+    const row = el('div', 'related');
+    related.forEach(c => {
+      const link = el('a', 'card');
+      link.href = 'character.html?slug=' + encodeURIComponent(c.slug);
+      link.append(image(c.thumbnail, c.name, 'thumb'), el('strong', '', c.name));
+      row.append(link);
+    });
+    app.append(el('h2', 'relatedTitle', 'ตัวละครอื่น ๆ'), row);
+  }
+
+  fetch('OC.json', { cache: 'no-cache' })
+    .then(res => {
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      return res.json();
+    })
+    .then(show)
+    .catch(err => { app.textContent = 'Error: ' + err.message; });</script>
+</body>
+</html>
