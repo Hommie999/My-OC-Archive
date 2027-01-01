@@ -69,6 +69,7 @@ hr {opacity: 80%; width: 300px; }
 }
 
 .card {max-width: 200px; text-align: center; overflow-wrap: anywhere; }
+@media (max-width: 600px) { .card {max-width: 150px;} }
 /* ชื่อตลค. */
 .card strong { display: block; text-decoration: none; font-size: 20px; font-family: kanit; color: var(--cream); font-weight: 400;}
 /* คำอธิบายตลค */
@@ -85,7 +86,7 @@ hr {opacity: 80%; width: 300px; }
   transition: filter 0.3s ease, transform 0.3s ease;
 }
 
-.card .thumb {border-radius: 1rem;}
+.card .thumb {border-radius: 1em;}
 .card .thumb:hover {transform: scale(1.05);}
 
 /* Detail page ----------------------------------------*/
